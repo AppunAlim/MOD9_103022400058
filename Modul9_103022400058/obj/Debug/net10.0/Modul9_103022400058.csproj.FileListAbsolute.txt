@@ -1,0 +1,5 @@
+D:\Modul9_103022400058\Modul9_103022400058\obj\Debug\net10.0\Modul9_103022400058.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modul9_103022400058\Modul9_103022400058\obj\Debug\net10.0\Modul9_103022400058.AssemblyInfoInputs.cache
+D:\Modul9_103022400058\Modul9_103022400058\obj\Debug\net10.0\Modul9_103022400058.AssemblyInfo.cs
+D:\Modul9_103022400058\Modul9_103022400058\obj\Debug\net10.0\Modul9_103022400058.csproj.CoreCompileInputs.cache
+D:\Modul9_103022400058\Modul9_103022400058\obj\Debug\net10.0\Modul9_103022400058.sourcelink.json
